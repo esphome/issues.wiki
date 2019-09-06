@@ -9,7 +9,7 @@ As there are many AC protocols out there, this list intent is to avoid implement
 | Tcl112 | 14 bytes - 112 bits | 0x23CB ____ | Fuego
 | Yashima | 9 bytes - 72 bits | 0xmmtt ff03 tt__ FFFF CF
 | Toshiba | 9 bytes - 72 bits | 0x4FB0 C03F 80t_ mf__ ss
-
+| Mitsubishi | 18 bytes | 0x23CB 2601 00mm mmtt 00ff 6100 0000 1040 00ss
 
 Template: fixed and variable info here:
 
